@@ -7,3 +7,4 @@ build/
 storage/
 *.log
 .DS_Store
+.vscode/
